@@ -34,7 +34,7 @@ const Navbar = ({ activeSection }) => {
           {/* Stylish Text Logo */}
           <div className="logo-container" onClick={() => scrollToSection('home')}>
             <div className="logo-wrapper">
-              <span className="logo-text">CAKORA</span>
+              <span className="logo-text">CAKLORA</span>
               <div className="logo-badge">Since 2010</div>
             </div>
           </div>
